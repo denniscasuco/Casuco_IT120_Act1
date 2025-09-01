@@ -1,0 +1,7 @@
+FirstName:Dennis 
+Middle:Palaca
+LastName:Casuco
+Gender:Male
+Age:20
+Birthday:October 31,2004
+Contacts:09463109523
