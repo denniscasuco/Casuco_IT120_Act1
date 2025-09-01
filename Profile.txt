@@ -5,3 +5,9 @@ Gender:Male
 Age:20
 Birthday:October 31,2004
 Contacts:09463109523
+Birth Of Place:Butuan Doctors
+Religion:Roman catholic
+Fathers's Name:Dennis L. Casuco
+Occupation:Driver
+Mothers Name:Analiza P. Casuco
+Occupation:Buyer of Rise
