@@ -2,3 +2,6 @@ Elementary School:Lapana Elementary
 Year Graduated:2017
 High School:Marcelina National High School
 Year Graduated:2023
+College:Caraga State University Cabadbaran Campus
+Program:BSIT
+Year Level:3rd Year
